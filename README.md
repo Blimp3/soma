@@ -3,7 +3,7 @@
 Soma is an engine for medical animation in the browser. It uses plain JavaScript and WebGL2.
 *The Message* is a showcase rendering from this engine. It lasts 3 minutes 26 seconds. The page and the code call it "the film".
 
-Website: [blimp3.github.io/als-motor-unit-exhibit](https://blimp3.github.io/als-motor-unit-exhibit/)
+Website: [blimp3.github.io/soma](https://blimp3.github.io/soma/)
 
 ![Six moments of The Message, from the whole body down to the muscle](docs/the-message.jpg)
 
